@@ -1,0 +1,7 @@
+/result
+/.direnv
+/.envrc
+*.log
+secrets.nix
+**/secrets.nix
+**/*.age
